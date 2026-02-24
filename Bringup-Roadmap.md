@@ -26,33 +26,33 @@ Tests to be run:
 Exit criteria:
 Repeat the FFT test from above, but using the loader to DMA both code and data into the AP, as opposed to loading byte-by-byte using the front panel.
 
-* * Phase 3 - Formatter
+# # Phase 3 - Formatter
 Exit criteria:
 Repeat the FFT test from above, but use the formatter to convert the output into Data General native floats.
 
-* * Phase 4 - Burst mode controller
+# # Phase 4 - Burst mode controller
 Exit criteria:
 Repeat the FFT test from above, but use the BMC to push the data to the AP.
 
-* * Phase 5 - Page Selection
+# # Phase 5 - Page Selection
 Exit criteria:
 A more advanced test shall be developed, to make use of the additional memory.
 
-* * Phase 6 - RDCP DMA
+# # Phase 6 - RDCP DMA
 Exit criteria:
 Repeat the DMA test, but using the RDCP boardset.
 
-* * Phase 7 - XP22
+# # Phase 7 - XP22
 Exit criteria:
 Code can run on the XP22.
 
-* * Phase 8 - Fortran
+# # Phase 8 - Fortran
 Tooling work to be done:
 * * A Fortran compiler for the AP
 
 Exit critera:
 We can run a whetstone performance test.
 
-* * Phase 9 - OS
+# # Phase 9 - OS
 Exit criteria:
 SUPER-100 runs, and we can interact with it.
